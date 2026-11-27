@@ -48,7 +48,7 @@
 "Intestatario","flag dichiarante","SI","evento.intestatari[0]","flagDichiarante","","obbligatoria"
 "Intestatario","flag comparente","SI","evento.intestatari[0]","flagComparente","","obbligatoria"
 "Intestatario","flag firmatario","SI","evento.intestatari[0]","flagFirmatario","","obbligatoria"
-"Officiante","Ufficiale di stato civile delegato al giuramento di cittadinanza","SI","evento.datiEventoCittadinanza","officiante","","opzionale"
+"Officiante ","Ufficiale di stato civile delegato al giuramento di cittadinanza","SI","evento.datiEventoCittadinanza","officiante","","opzionale"
 "Officiante ","Cognome","SI","evento.ufficialeStatoCivile","cognome","","opzionale"
 "Officiante ","Nome","SI","evento.ufficialeStatoCivile","nome","","opzionale"
 "Officiante ","Identificativo unico nazionale","NO","evento.ufficialeStatoCivile","idANPR","","opzionale"

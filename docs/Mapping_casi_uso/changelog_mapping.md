@@ -1,3 +1,237 @@
+#Changelog mappatura casi uso 1.55.0  
+
+## Casi uso aggiunti : 1
+* trascrizioni/Trascr_Matr_008.csv
+
+## Casi uso rimossi : 0
+
+## Casi uso modificati : 12
+* matrimoni/Matr_023.csv
+* riconoscimenti/Rico_001.csv
+* riconoscimenti/Rico_002.csv
+* riconoscimenti/Rico_003.csv
+* riconoscimenti/Rico_016.csv
+* riconoscimenti/Rico_021.csv
+* trascrizioni/Trascr_UnCiv_001.csv
+* trascrizioni/Trascr_UnCiv_002.csv
+* trascrizioni/Trascr_UnCiv_003.csv
+* trascrizioni/Trascr_UnCiv_004.csv
+* trascrizioni/Trascr_UnCiv_005.csv
+* trascrizioni/Trascr_UnCiv_999.csv
+
+### Modifiche per il caso uso matrimoni/Matr_023.csv : 
+* Presenti modifiche per 'Formula 175' (riga:2)
+* Aggiunto 'Formula 175-bis.1' (riga:3)
+* Aggiunto 'Formula 175-quater.1' (riga:4)
+* Aggiunto 'Formula 175-quinquies.1' (riga:5)
+* Aggiunto 'evento.negoziazioneAssistita.dataStipulaAccordo' (riga:11)
+* Presenti modifiche per 'evento.enteDichiarante.dataTrascrizione' (riga:47)
+* Presenti modifiche per 'evento.enteDichiarante.estremiDocumento' (riga:48)
+* Presenti modifiche per 'evento.enteDichiarante.nomeEnte' (riga:49)
+* Presenti modifiche per 'evento.enteDichiarante.idProvinciaEnte' (riga:50)
+* Presenti modifiche per 'evento.enteDichiarante.siglaProvinciaEnte' (riga:51)
+* Presenti modifiche per 'evento.enteDichiarante.idComuneEnte' (riga:52)
+* Presenti modifiche per 'evento.enteDichiarante.nomeComuneEnte' (riga:53)
+* Presenti modifiche per 'evento.intestatari[0].cognome' (riga:54)
+* Presenti modifiche per 'evento.intestatari[1].cognome' (riga:86)
+* Aggiunto 'evento.negoziazioneAssistita.foroAvvocatoConiuge1' (riga:118)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.cognome' (riga:119)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.nome' (riga:120)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idANPR' (riga:121)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.sesso' (riga:122)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idFormatodata' (riga:123)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.formatodata' (riga:124)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.dataNascita' (riga:125)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idStatoNascita' (riga:126)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.nomeStatoNascita' (riga:127)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idProvinciaNascita' (riga:128)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.siglaProvinciaNascita' (riga:129)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idComuneNascita' (riga:130)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.nomeComuneNascita' (riga:131)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.localitaEsteraNascita' (riga:132)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idNazionalita' (riga:133)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.nazionalita' (riga:134)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.tipoImpedimento' (riga:135)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.flagIrreperibile' (riga:136)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idStatoResidenza' (riga:137)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.nomeStatoResidenza' (riga:138)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idProvinciaResidenza' (riga:139)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.siglaProvinciaResidenza' (riga:140)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.idComuneResidenza' (riga:141)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.nomeComuneResidenza' (riga:142)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.indirizzoResidenza' (riga:143)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.flagDichiarante' (riga:144)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.flagComparente' (riga:145)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge1.flagFirmatario' (riga:146)
+* Aggiunto 'evento.negoziazioneAssistita.dataRicezioneAttoConiuge1' (riga:147)
+* Aggiunto 'evento.negoziazioneAssistita.protocolloAttoConiuge1' (riga:148)
+* Aggiunto 'evento.negoziazioneAssistita.foroAvvocatoConiuge2' (riga:149)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.cognome' (riga:150)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.nome' (riga:151)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idANPR' (riga:152)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.sesso' (riga:153)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idFormatodata' (riga:154)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.formatodata' (riga:155)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.dataNascita' (riga:156)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idStatoNascita' (riga:157)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.nomeStatoNascita' (riga:158)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idProvinciaNascita' (riga:159)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.siglaProvinciaNascita' (riga:160)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idComuneNascita' (riga:161)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.nomeComuneNascita' (riga:162)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.localitaEsteraNascita' (riga:163)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idNazionalita' (riga:164)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.nazionalita' (riga:165)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.tipoImpedimento' (riga:166)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.flagIrreperibile' (riga:167)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idStatoResidenza' (riga:168)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.nomeStatoResidenza' (riga:169)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idProvinciaResidenza' (riga:170)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.siglaProvinciaResidenza' (riga:171)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.idComuneResidenza' (riga:172)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.nomeComuneResidenza' (riga:173)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.indirizzoResidenza' (riga:174)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.flagDichiarante' (riga:175)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.flagComparente' (riga:176)
+* Aggiunto 'evento.negoziazioneAssistita.avvocatoConiuge2.flagFirmatario' (riga:177)
+* Aggiunto 'evento.negoziazioneAssistita.dataRicezioneAttoConiuge2' (riga:178)
+* Aggiunto 'evento.negoziazioneAssistita.protocolloAttoConiuge2' (riga:179)
+* Aggiunto 'evento.separazione.accordoSeparazione.idAnsc' (riga:180)
+* Aggiunto 'evento.separazione.accordoSeparazione.idProvinciaRegistrazione' (riga:181)
+* Aggiunto 'evento.separazione.accordoSeparazione.siglaProvinciaRegistrazione' (riga:182)
+* Aggiunto 'evento.separazione.accordoSeparazione.idComuneRegistrazione' (riga:183)
+* Aggiunto 'evento.separazione.accordoSeparazione.nomeComuneRegistrazione' (riga:184)
+* Aggiunto 'evento.separazione.accordoSeparazione.idtipocontenuto' (riga:185)
+* Aggiunto 'evento.separazione.accordoSeparazione.numeroatto' (riga:186)
+* Aggiunto 'evento.separazione.accordoSeparazione.annoAtto' (riga:187)
+* Aggiunto 'evento.separazione.accordoSeparazione.dataformazione' (riga:188)
+* Aggiunto 'evento.separazione.accordoSeparazione.parte' (riga:189)
+* Aggiunto 'evento.separazione.accordoSeparazione.serie' (riga:190)
+* Aggiunto 'evento.separazione.accordoSeparazione.volume' (riga:191)
+* Aggiunto 'evento.separazione.accordoSeparazione.tipologia' (riga:192)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.idAnsc' (riga:193)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.idProvinciaRegistrazione' (riga:194)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.siglaProvinciaRegistrazione' (riga:195)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.idComuneRegistrazione' (riga:196)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.nomeComuneRegistrazione' (riga:197)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.idtipocontenuto' (riga:198)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.numeroatto' (riga:199)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.annoAtto' (riga:200)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.dataformazione' (riga:201)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.parte' (riga:202)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.serie' (riga:203)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.volume' (riga:204)
+* Aggiunto 'evento.trascrizioneSeparazione.eventoCollegato.tipologia' (riga:205)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.idAnsc' (riga:206)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.idProvinciaRegistrazione' (riga:207)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.siglaProvinciaRegistrazione' (riga:208)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.idComuneRegistrazione' (riga:209)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.nomeComuneRegistrazione' (riga:210)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.idtipocontenuto' (riga:211)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.numeroatto' (riga:212)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.annoAtto' (riga:213)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.dataformazione' (riga:214)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.parte' (riga:215)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.serie' (riga:216)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.volume' (riga:217)
+* Aggiunto 'evento.separazione.confermaAccordoSeparazione.tipologia' (riga:218)
+
+### Modifiche per il caso uso riconoscimenti/Rico_001.csv : 
+* Aggiunto 'evento.madre.flagSoggettoPerRicerca' (riga:84)
+
+### Modifiche per il caso uso riconoscimenti/Rico_002.csv : 
+* Aggiunto 'evento.madre.flagSoggettoPerRicerca' (riga:83)
+
+### Modifiche per il caso uso riconoscimenti/Rico_003.csv : 
+* Aggiunto 'evento.madre.flagSoggettoPerRicerca' (riga:84)
+
+### Modifiche per il caso uso riconoscimenti/Rico_016.csv : 
+* Aggiunto 'evento.madre.flagSoggettoPerRicerca' (riga:51)
+
+### Modifiche per il caso uso riconoscimenti/Rico_021.csv : 
+* Aggiunto 'evento.madre.flagSoggettoPerRicerca' (riga:80)
+
+### Modifiche per il caso uso trascrizioni/Trascr_UnCiv_001.csv : 
+* Presenti modifiche per 'evento.intestatari[0].dataNascita' (riga:36)
+* Presenti modifiche per 'evento.intestatari[0].idStatoNascita' (riga:37)
+* Presenti modifiche per 'evento.intestatari[0].nomeStatoNascita' (riga:38)
+* Presenti modifiche per 'evento.intestatari[0].idNazionalita' (riga:44)
+* Presenti modifiche per 'evento.intestatari[0].nazionalita' (riga:45)
+* Aggiunto 'evento.intestatari[0].anni' (riga:58)
+* Presenti modifiche per 'evento.intestatari[1].dataNascita' (riga:70)
+* Presenti modifiche per 'evento.intestatari[1].idStatoNascita' (riga:71)
+* Presenti modifiche per 'evento.intestatari[1].nomeStatoNascita' (riga:72)
+* Presenti modifiche per 'evento.intestatari[1].idNazionalita' (riga:78)
+* Presenti modifiche per 'evento.intestatari[1].nazionalita' (riga:79)
+* Aggiunto 'evento.intestatari[1].anni' (riga:92)
+
+### Modifiche per il caso uso trascrizioni/Trascr_UnCiv_002.csv : 
+* Presenti modifiche per 'evento.intestatari[0].dataNascita' (riga:36)
+* Presenti modifiche per 'evento.intestatari[0].idStatoNascita' (riga:37)
+* Presenti modifiche per 'evento.intestatari[0].nomeStatoNascita' (riga:38)
+* Presenti modifiche per 'evento.intestatari[0].idNazionalita' (riga:44)
+* Presenti modifiche per 'evento.intestatari[0].nazionalita' (riga:45)
+* Aggiunto 'evento.intestatari[0].anni' (riga:58)
+* Presenti modifiche per 'evento.intestatari[1].dataNascita' (riga:70)
+* Presenti modifiche per 'evento.intestatari[1].idStatoNascita' (riga:71)
+* Presenti modifiche per 'evento.intestatari[1].nomeStatoNascita' (riga:72)
+* Presenti modifiche per 'evento.intestatari[1].idNazionalita' (riga:78)
+* Presenti modifiche per 'evento.intestatari[1].nazionalita' (riga:79)
+* Aggiunto 'evento.intestatari[1].anni' (riga:92)
+
+### Modifiche per il caso uso trascrizioni/Trascr_UnCiv_003.csv : 
+* Presenti modifiche per 'evento.intestatari[0].dataNascita' (riga:35)
+* Presenti modifiche per 'evento.intestatari[0].idStatoNascita' (riga:36)
+* Presenti modifiche per 'evento.intestatari[0].nomeStatoNascita' (riga:37)
+* Presenti modifiche per 'evento.intestatari[0].idNazionalita' (riga:43)
+* Presenti modifiche per 'evento.intestatari[0].nazionalita' (riga:44)
+* Aggiunto 'evento.intestatari[0].anni' (riga:57)
+* Presenti modifiche per 'evento.intestatari[1].dataNascita' (riga:69)
+* Presenti modifiche per 'evento.intestatari[1].idStatoNascita' (riga:70)
+* Presenti modifiche per 'evento.intestatari[1].nomeStatoNascita' (riga:71)
+* Presenti modifiche per 'evento.intestatari[1].idNazionalita' (riga:77)
+* Presenti modifiche per 'evento.intestatari[1].nazionalita' (riga:78)
+* Aggiunto 'evento.intestatari[1].anni' (riga:91)
+
+### Modifiche per il caso uso trascrizioni/Trascr_UnCiv_004.csv : 
+* Presenti modifiche per 'evento.intestatari[0].dataNascita' (riga:35)
+* Presenti modifiche per 'evento.intestatari[0].idStatoNascita' (riga:36)
+* Presenti modifiche per 'evento.intestatari[0].nomeStatoNascita' (riga:37)
+* Presenti modifiche per 'evento.intestatari[0].idNazionalita' (riga:43)
+* Presenti modifiche per 'evento.intestatari[0].nazionalita' (riga:44)
+* Aggiunto 'evento.intestatari[0].anni' (riga:57)
+* Presenti modifiche per 'evento.intestatari[1].dataNascita' (riga:69)
+* Presenti modifiche per 'evento.intestatari[1].idStatoNascita' (riga:70)
+* Presenti modifiche per 'evento.intestatari[1].nomeStatoNascita' (riga:71)
+* Presenti modifiche per 'evento.intestatari[1].idNazionalita' (riga:77)
+* Presenti modifiche per 'evento.intestatari[1].nazionalita' (riga:78)
+* Aggiunto 'evento.intestatari[1].anni' (riga:91)
+
+### Modifiche per il caso uso trascrizioni/Trascr_UnCiv_005.csv : 
+* Presenti modifiche per 'evento.intestatari[0].dataNascita' (riga:35)
+* Presenti modifiche per 'evento.intestatari[0].idStatoNascita' (riga:36)
+* Presenti modifiche per 'evento.intestatari[0].nomeStatoNascita' (riga:37)
+* Presenti modifiche per 'evento.intestatari[0].idNazionalita' (riga:43)
+* Presenti modifiche per 'evento.intestatari[0].nazionalita' (riga:44)
+* Aggiunto 'evento.intestatari[0].anni' (riga:57)
+* Presenti modifiche per 'evento.intestatari[1].dataNascita' (riga:69)
+* Presenti modifiche per 'evento.intestatari[1].idStatoNascita' (riga:70)
+* Presenti modifiche per 'evento.intestatari[1].nomeStatoNascita' (riga:71)
+* Presenti modifiche per 'evento.intestatari[1].idNazionalita' (riga:77)
+* Presenti modifiche per 'evento.intestatari[1].nazionalita' (riga:78)
+* Aggiunto 'evento.intestatari[1].anni' (riga:91)
+
+### Modifiche per il caso uso trascrizioni/Trascr_UnCiv_999.csv : 
+* Presenti modifiche per 'evento.intestatari[0].dataNascita' (riga:30)
+* Presenti modifiche per 'evento.intestatari[0].idStatoNascita' (riga:31)
+* Presenti modifiche per 'evento.intestatari[0].nomeStatoNascita' (riga:32)
+* Aggiunto 'evento.intestatari[0].anni' (riga:52)
+* Presenti modifiche per 'evento.intestatari[1].dataNascita' (riga:64)
+* Presenti modifiche per 'evento.intestatari[1].idStatoNascita' (riga:65)
+* Presenti modifiche per 'evento.intestatari[1].nomeStatoNascita' (riga:66)
+* Aggiunto 'evento.intestatari[1].anni' (riga:86)
+
+
 #Changelog mappatura casi uso 1.53.6  
 
 ## Casi uso aggiunti : 0

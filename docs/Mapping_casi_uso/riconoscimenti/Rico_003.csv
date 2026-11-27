@@ -81,6 +81,7 @@
 "Madre","Comune AIRE","NO","evento.madre","idComuneAIRE","","obbligatoria"
 "Madre","Comune AIRE - Descrizione","NO","evento.madre","nomeComuneAIRE","113","obbligatoria"
 "Madre","Trasmissione residenza estera","NO","evento.madre","flagTrasmissioneResidenzaEstera","113","obbligatoria"
+"Madre","Soggetto per ricerca","NO","evento.madre","flagSoggettoPerRicerca","113","obbligatoria"
 "Padre","Cognome","NO","evento.padre","cognome","113","obbligatoria"
 "Padre","Nome","SI","evento.padre","nome","","obbligatoria"
 "Padre","Identificativo unico nazionale","NO","evento.padre","idANPR","","obbligatoria"

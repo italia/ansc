@@ -1276,7 +1276,7 @@ components:
           example: 'femmina'
         idFormatodata:
           type: string
-          description: formato data secondo decodifica ANSC_125, per trascrizione matrimonio estero ANSC_172
+          description: formato data secondo decodifica ANSC_125, per trascrizione matrimonio/unione civile estero ANSC_172 (1 = Completa, 2 = Senza giorno, 3 = Senza giorno e mese, 4 = Solo eta', 5 = Senza data o eta')
           example: '1'
         formatodata:
           type: string
@@ -1424,6 +1424,10 @@ components:
           type: string
           description: identificativo dell'anagrafica del soggetto
           example: '1234'
+        flagSoggettoPerRicerca:
+          type: boolean
+          description: Indica se il soggetto e' consultabile nella ricerca di eventi per soggetto nel caso ,ad esempio, di Riconoscimenti Prenatali in cui non è presente l'intestatario (deve valere true per il soggetto 'madre' di tali casi d'uso)
+          example: false
     ModelEnteDichiarante:
       properties:
         tipologiaTrascrizione:
@@ -3216,7 +3220,7 @@ components:
       properties:
         tipoAccordo:
           type: string
-          description: Tipo di accordi di separazione (decodifica ANSC_53)
+          description: Tipo di accordi di separazione (decodifica ANSC_53), per usecase 365699 (decodifica ANSC_185).
         presenzaConiuge1:
           type: boolean
           description: Il coniuge 1 è presente?

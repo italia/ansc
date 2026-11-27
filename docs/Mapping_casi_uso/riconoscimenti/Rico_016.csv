@@ -48,6 +48,7 @@
 "Dichiarante","flag dichiarante","NO","evento.dichiarante","flagDichiarante","","obbligatoria"
 "Dichiarante","flag comparente","NO","evento.dichiarante","flagComparente","","obbligatoria"
 "Dichiarante","flag firmatario","NO","evento.dichiarante","flagFirmatario","","obbligatoria"
+"Dichiarante","Soggetto per ricerca","NO","evento.madre","flagSoggettoPerRicerca","113","obbligatoria"
 "Madre","Cognome","NO","evento.madre","cognome","113","obbligatoria"
 "Madre","Nome","SI","evento.madre","nome","","obbligatoria"
 "Madre","Identificativo unico nazionale","NO","evento.madre","idANPR","","obbligatoria"

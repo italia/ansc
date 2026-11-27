@@ -17,6 +17,7 @@
 "Formazione atto","Ora formazione","SI","evento","ora","","obbligatoria"
 "Formazione atto","Minuti formazione","SI","evento","minuto","","obbligatoria"
 "Dati generali","Presentazione documenti","SI","evento","datiProdotti","","obbligatoria"
+"Dati generali","Scelta cambio cognome","NO","evento.datiEventoRiconoscimento","tipoSceltaCognome","","obbligatoria"
 "Dichiarante","Dichiarante","SI","evento","tipoDichiarante","","obbligatoria"
 "Dichiarante","Cognome","NO","evento.dichiarante","cognome","","obbligatoria"
 "Dichiarante","Nome","NO","evento.dichiarante","nome","","obbligatoria"
@@ -220,5 +221,4 @@
 "Dettagli evento","Figlio premorto","SI","evento.datiEventoRiconoscimento","preMorto","","obbligatoria"
 "Dettagli evento","Presenza discendenti","NO","evento.datiEventoRiconoscimento","presenzaDiscendenti","","obbligatoria"
 "Dettagli evento","Tipologia consenso del padre","SI","evento.consensoPadre","tipoConsenso","","obbligatoria"
-"Dettagli evento","Scelta cambio cognome","SI","evento.datiEventoRiconoscimento","tipoSceltaCognome","","obbligatoria"
 "Dettagli evento","Tipo dichiarazione assenso","SI","evento.datiEventoRiconoscimento","assensoFiglio","","obbligatoria"

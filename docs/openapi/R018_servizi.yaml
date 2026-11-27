@@ -108,6 +108,10 @@ components:
       allOf:
         - $ref: 'https://italia.github.io/ansc/docs/openapi/base_servizi.yaml#/components/schemas/AnscRequest'
       properties:
+        forcingCode:
+          type: string
+          description: codice di forzatura
+          example: 'XXXXX_1234'
         soggetto:
           description: Soggetto alla quale si intende riconciliarne un altro
           allOf:
@@ -125,6 +129,10 @@ components:
         - $ref: 'https://italia.github.io/ansc/docs/openapi/base_servizi.yaml#/components/schemas/AnscRequest'
         - type: object
           properties:
+            forcingCode:
+              type: string
+              description: codice di forzatura
+              example: 'XXXXX_1234'
             soggettoANPR:
               description: Soggetto anpr
               allOf:
@@ -139,6 +147,10 @@ components:
         - $ref: 'https://italia.github.io/ansc/docs/openapi/base_servizi.yaml#/components/schemas/AnscResponse'
         - type: object
           properties:
+            forcingCode:
+              type: string
+              description: codice di forzatura
+              example: 'XXXXX_1234'
             esitoRiconciliazioneSoggetti:
               $ref: '#/components/schemas/EsitoRiconciliazioneSoggetti'
     EsitoRiconciliazioneSoggetti:

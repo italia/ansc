@@ -382,6 +382,11 @@ components:
           format: date
           description: Data Di Nascita
           example: '2020-01-01'
+        idTipoSoggetto:
+              type: array
+              items:
+                type: string
+                description: Codici del tipo soggetto (decodifica ANSC_184)
     ConsultazioneANSCEventoRequest:
       description: Richiesta del servizio di ricerca per evento
       allOf:

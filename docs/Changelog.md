@@ -22,6 +22,49 @@ NOTE:
 
 ## [Unreleased]
 
+## [1.55.0 - 03-12-2026]
+
+### Added
+
+- [versione] Aggiunta versione 100036
+- [feature] Nuovo UC: Trascrizione di matrimonio celebrato presso il consolato di un comune italiano (ID 353) <https://github.com/italia/ansc/issues/3791>
+- [feature] Conservazione: gestione e conservazione atti senza intestatario (ID 358)
+- [feature] Evoluzione UC Annotazione per separazione: aggiunte le tipologie di separazione previste dalla normativa (ID 357)
+- [feature] Riconoscimento di maggiorenne senza assenso: bloccata la notifica anagrafica e reso non obbligatorio la scelta nuovo cognome (ID 354)
+- [feature] Evoluzione UC Trascrizione del provvedimento del Tribunale per cambiamento del cognome del minore riconosciuto (art. 262): gestione dell'annotazione  automaticamente generata FORM.148 (ID 351) <https://github.com/italia/ansc/issues/1906>
+
+- [casi d'uso] Aggiunto nuovo caso d'uso 3.3.5.0.0.4 (Trascr_Matr_008) (ID 353)
+- [decodifiche] Aggiunta decodifica DEC_TIPO_SOGGETTO (ANSC_184) per ID 358
+- [decodifiche] Aggiunta decodifica DEC_TIPO_ACCORDO_DIVORZIO_ANNOTAZIONE_MANUALE (ANSC_185) per ID 357
+- [decodifiche] Aggiunto valore 5 = Senza data o eta' alla decodifica DEC_FORMATO_DATA_EXT (ANSC_172)
+- [decodifiche] Aggiunte decodifiche a DEC_USE_CASE (ANSC_03) per ID 353
+- Gestione forcingCode in riconciliazione soggetti per forzare la riconciliazione
+
+### model_evento.yaml
+- Aggiornata descrizione campo idFormatodata in ModelSoggetto
+- Aggiornata descrizione campo tipoAccordo in ModelSeparazione
+- Aggiunta proprietà "flagSoggettoPerRicerca" di tipo boolean in ModelSoggetto (ID 358)
+
+- [R005_consultazione_ansc.yaml]
+  - Modificati i servizi per gestire il nuovo campo "idTipoSoggetto" in CriteriRicercaSoggetto (ID 358):
+    -/consultazione/ansc/soggetto/1
+    -/consultazione/ansc/soggetto/sintetico/1
+
+- [R018_servizi.yaml]
+  - Aggiunto il parametro forcingCode neiel servizio di riconciliazione request e response
+  
+### Fixed
+- [SC/WA] Trascrizione unione civile: resi opzionali i dati dei coniugi tranne quelli fodndamentali come fatto nel matrimonio
+- [WA/SC] Corretta gestione di annotazione modificativa di cambio cognome <https://github.com/italia/ansc/issues/3939>
+- [WA/SC] Trascrizione atti matrimonio dall'estero: eliminata l'obbligatorietà della data/età
+- [WA/SC] Trascrizione atti unione civile dall'estero: eliminata l'obbligatorietà della data/età e del luogo di nascita
+- [SC/WA] Riconciliazione soggetto: aggiunta possibilità di forzare il sistema e riconciliare due posizioni anagrafiche differenti afferenti ad uno stesso soggetto
+- [SC/WA] Estensione caso d'uso di trascrizione nascita  1.3.6.1 Formazione atto di nascita su autorizzazione tribunale (art. 32 e art 95) per trasxcrivere anche atti di avi con data nascita inferiore al 1900 <https://github.com/italia/ansc/issues/3802> <https://github.com/italia/ansc/issues/3836> <https://github.com/italia/ansc/issues/3978> <https://github.com/italia/ansc/issues/4054>
+- [WA] Corretta nota tecnica per evitare di eliminare le annotazioni contestuali dai dati eccedenti
+- [SC] UC 1354: corretta annotazione automatica generata <https://github.com/italia/ansc/issues/4141>
+- [SC] Correzione adozione in casi particolari: estratto di nascita non riportava i genitori naturali <https://github.com/italia/ansc/issues/4148>
+- [WA] Nota tecnica: corretta annotazione automatica generata a seguito di nota tecnica su atti secondari
+
 ## [1.54.3 - 19-11-2026]
 
 ### Fixed
