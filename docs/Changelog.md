@@ -22,6 +22,22 @@ NOTE:
 
 ## [Unreleased]
 
+## [1.55.1 - 17-12-2026]
+
+### Fixed
+
+- [WA] Corretta consultazione indici annuali e firma verbale di chiusura da parte del comune
+- [WA] Esteso servizio di disassociazione annotazione per consentire la disassociazione anche in caso di annotazione rettificativa di annullamento <https://github.com/italia/ansc/issues/4111>
+- [SC] Aggiunto controllo formale su data validità per eviytare problemi nelle notifiche ANPR <https://github.com/italia/ansc/issues/4145>
+- Formato errato per allegato Evento Rettifica/Nota Tecnica
+- [SC] Anteprima Processo Verbale: corretto errore in caso di due mamme <https://github.com/italia/ansc/issues/4182>
+- [WA] UC 438100: aggiunti dati volume serie parte in caso di matrimonio cartaceo <https://github.com/italia/ansc/issues/4188>
+- [SC] Corretto errore L'UTENTE LOGGATO NON HA ACCESSO ALLA RISORSA in approvazione della notifica di annotazione automatica <https://github.com/italia/ansc/issues/4201>
+- Modificati template certificati ed estratti: oscuramento provincie per aderire a quanto previsto dalla normativa vigente
+- [WA] Corretto errore in servizio di riconciliazione soggetti ANSC, ANPR
+- [SC/WA] Aggiornamento controllo del comune in fase di firma attestazione per conformità per tenere conto anche della competenza <https://github.com/italia/ansc/issues/4236> <https://github.com/italia/ansc/issues/4240>
+- [WA] Aggiornamento NotaTecnica per gestione cambio intestatario  <https://github.com/italia/ansc/issues/4164>
+
 ## [1.55.0 - 03-12-2026]
 
 ### Added

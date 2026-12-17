@@ -1,3 +1,19 @@
+#Changelog mappatura casi uso 1.55.1  
+
+## Casi uso aggiunti : 0
+
+## Casi uso rimossi : 0
+
+## Casi uso modificati : 1
+* trascrizioni/Trascr_UnCiv_006.csv
+
+### Modifiche per il caso uso trascrizioni/Trascr_UnCiv_006.csv : 
+* Aggiunto 'evento.eventoCollegato.idtipocontenuto' (riga:107)
+* Aggiunto 'evento.eventoCollegato.parte' (riga:111)
+* Aggiunto 'evento.eventoCollegato.serie' (riga:112)
+* Aggiunto 'evento.eventoCollegato.volume' (riga:113)
+
+
 #Changelog mappatura casi uso 1.55.0  
 
 ## Casi uso aggiunti : 1
