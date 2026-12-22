@@ -1154,6 +1154,10 @@ components:
           type: string
           description: Descrizione dell'atto da trascrivere
           example:  'Descrizione'
+        nomeConsolatoConvenzionato:
+          type: string
+          description: Nome Consolato Convenzionato con Italia
+          example: 'Consolato del Regno del Regno del Marocco'
     ModelLuogoML:
       properties:
         luogo:
@@ -1491,6 +1495,10 @@ components:
           type: string
           description: Codice identificativo univoco del documento da trascrivere.
           example: 'A1342'
+        nomeConsolatoConvenzionato:
+          type: string
+          description: Nome Consolato Convenzionato con Italia
+          example: 'Consolato del Regno del Regno del Marocco'
 
     ModelEnteEstero:
       allOf:

@@ -22,6 +22,17 @@ NOTE:
 
 ## [Unreleased]
 
+## [1.55.2 - 22-12-2026]
+
+### Fixed
+
+- [SC] Correzione problema nella validazione soggetti nati all'estero: (181800) 
+- [WA-SC] Correzione problema blocco presa visione in seguito a rifiuto processo verbale da antivirus <https://github.com/italia/ansc/issues/4264>
+
+### model_evento.yaml
+- Aggiunta proprietà "nomeConsolatoConvenzionato" di tipo String in ModelEnteDichiarante: <https://github.com/italia/ansc/issues/4271>
+
+
 ## [1.55.1 - 17-12-2026]
 
 ### Fixed
